@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "Cache",
+  "version": "0.1.0",
+  "description": "Your saves and projects in Chrome's side panel.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyGz7luyNwK4ExGos9tMzndM0gRLOUTs6Vhf5Fhzvcczc9THNBHWNeJLh12AjyltToKFBO5GrzvlplsA3p4aF3lN/2SxTo9fYybR+3YpdWYARCoqLn5tLWXHObsWP4E5lO3IWboRATOGh0EsiVqfVqGuEpp4wzNiQty9f2kS6O0Ud8p8HhTT8HNNYgLPfY/QRBxVnEqpjvRPp/w7xUv6JGTflxm5N/nAR7x0BH5+PTC05h145LSZuPfXHXH4+laIjP7ZNFFPe59aVHHBTMNrx+f+E0CmyyLdtRcsoSX9cpLvEEQ7Ea0CtjNFxZ7W+InXs6rs3fpcTEQzXkk2BCGN54wIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Cache",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "src/panel/index.html"
+  },
+  "permissions": [
+    "activeTab",
+    "sidePanel",
+    "storage",
+    "scripting",
+    "contextMenus"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Open Cache"
+    },
+    "save-page": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "Save this page"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/auth/auth.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
