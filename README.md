@@ -2,9 +2,11 @@
 
 The whole Cache app in Chrome's side panel: your Library, Search, Ask, and Save for whatever page you're on.
 
-This is an early test build. It isn't on the Chrome Web Store yet, so Chrome installs it in developer mode.
+**Cache for Chrome is on the Chrome Web Store:** [Add to Chrome](https://chromewebstore.google.com/detail/gpgjahmiblglfjgolgnfmgcinacopmjd). That's the easiest way to install it, and it updates itself.
 
-## Install
+The files below are for testers who want a build before it reaches the store. Chrome installs them in developer mode.
+
+## Install a test build
 
 1. On this page, click the green **Code** button, then **Download ZIP**. Unzip it: you get a `cache-for-chrome-main` directory.
    (Or download **cache-for-chrome-0.1.0.zip** from [the latest release](https://github.com/cacheanything/cache-for-chrome/releases/latest) and unzip that: you get `cache-for-chrome-0.1.0`. Either one works.)
