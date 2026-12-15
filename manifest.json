@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Cache",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your saves and projects in Chrome's side panel.",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyGz7luyNwK4ExGos9tMzndM0gRLOUTs6Vhf5Fhzvcczc9THNBHWNeJLh12AjyltToKFBO5GrzvlplsA3p4aF3lN/2SxTo9fYybR+3YpdWYARCoqLn5tLWXHObsWP4E5lO3IWboRATOGh0EsiVqfVqGuEpp4wzNiQty9f2kS6O0Ud8p8HhTT8HNNYgLPfY/QRBxVnEqpjvRPp/w7xUv6JGTflxm5N/nAR7x0BH5+PTC05h145LSZuPfXHXH4+laIjP7ZNFFPe59aVHHBTMNrx+f+E0CmyyLdtRcsoSX9cpLvEEQ7Ea0CtjNFxZ7W+InXs6rs3fpcTEQzXkk2BCGN54wIDAQAB",
   "icons": {

@@ -9,7 +9,7 @@ The files below are for testers who want a build before it reaches the store. Ch
 ## Install a test build
 
 1. On this page, click the green **Code** button, then **Download ZIP**. Unzip it: you get a `cache-for-chrome-main` directory.
-   (Or download **cache-for-chrome-0.1.0.zip** from [the latest release](https://github.com/cacheanything/cache-for-chrome/releases/latest) and unzip that: you get `cache-for-chrome-0.1.0`. Either one works.)
+   (Or download **cache-for-chrome-0.1.1.zip** from [the latest release](https://github.com/cacheanything/cache-for-chrome/releases/latest) and unzip that: you get `cache-for-chrome-0.1.1`. Either one works.)
 2. In Chrome, open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and choose the unzipped directory (the one with `manifest.json` directly inside it).
 4. Click the puzzle piece by the address bar, then the icon beside Cache to keep it there.
